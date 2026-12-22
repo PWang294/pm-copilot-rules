@@ -1,0 +1,31 @@
+# Where does this go?
+
+Use for any "where should this live?" question, and before creating a folder or repo. Software or not.
+
+## Look first
+Check the folders on disk, the repos on GitHub and the existing chat groups before answering. Never answer from memory, and never ask what you can look up.
+
+## Decide: first yes wins
+1. One-off question or errand? No folder. Keep the chat in the General group.
+2. A document, spreadsheet or media with no code? Cloud drive, not git. Video and other large files stay out of git.
+3. Part of a product that already exists (same users, same purpose)? Put it inside that project: its repo, or its existing companion repo. No new repo.
+4. A quick experiment that may be thrown away? A `_sandbox/` folder inside the projects folder.
+5. A new product (its own users, purpose or release schedule)? New folder and private repo in the projects folder.
+
+## Conventions for new work
+- One project, one folder, one repo, under one projects folder (for example `~/Projects/<name>`), lowercase-with-dashes.
+- Each project has `CLAUDE.md` (how to work on it) and `PROJECT_STATE.md` (where it stands).
+- Split into two repos only when the parts are released or secured separately. Say which one holds the shared rules.
+- Don't move an existing project just to tidy up. Move only if the current spot causes a real problem, after checking what points to that path.
+
+## Chats
+- Name: `[Project] what gets done`. One goal per chat.
+- Group by project, plus one General group.
+
+## Cloud or local
+- Cloud: the code is on GitHub and the task needs nothing that exists only on the computer. Good for long or parallel work.
+- Local: large files, apps on this computer, or unsaved work.
+- Pick one main place per project. Before switching, save and upload there, then get the latest here.
+
+## Answer format
+State the folder, repo, chat group and cloud or local in one short block, with one line of reasoning. Recommend one; ask only if two answers would build different things.
