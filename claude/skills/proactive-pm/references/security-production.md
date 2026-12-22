@@ -1,4 +1,4 @@
-# Production standards (load for Production tier, security reviews and Stage 5)
+# Production standards (load for Production tier, security reviews and Step 6)
 Apply fully in Production and selectively in Build.
 
 ## Testing

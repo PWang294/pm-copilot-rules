@@ -6,7 +6,7 @@
 ## Data model and API contracts
 ## Acceptance criteria (pass/fail)
 - [ ]
-## Prototype feedback (Stage 4)
+## Prototype feedback (Step 5)
 ## Security and OWASP log (Production)
 - ASVS chapters in scope:
 - Top 10:2025 review:

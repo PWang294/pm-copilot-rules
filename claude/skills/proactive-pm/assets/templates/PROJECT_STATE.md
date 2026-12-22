@@ -1,11 +1,14 @@
 # Project State (Living Tracker & Handoff): <name>
-**Tier:** ... **Stage:** 0-6 ... **Milestone:** X of Y
+**Tier:** ... **Build step:** 1-6 ... **Milestone:** X of Y
 ## Milestones
 - [x] done
 - [~] in progress
 - [ ] next
 ## Decision Log
 | Date | Choice | Plain-English reason |
+|---|---|---|
+## Skipped steps (accepted risks)
+| Date | Step skipped | Risk I accepted |
 |---|---|---|
 ## v2 Backlog (parked ideas)
 -
