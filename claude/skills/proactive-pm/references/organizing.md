@@ -21,6 +21,8 @@ Check the folders on disk, the repos on GitHub and the existing chat groups befo
 ## Chats
 - Name: `[Project] what gets done`. One goal per chat.
 - Group by project, plus one General group.
+- A chat started from inside another chat is tucked under it and follows its group, whatever its project. Start project work from that project's chat or a fresh one, not from a General chat.
+- Group and chat names use the product's current name, even if the folder keeps an older one.
 
 ## Cloud or local
 - Cloud: the code is on GitHub and the task needs nothing that exists only on the computer. Good for long or parallel work.
