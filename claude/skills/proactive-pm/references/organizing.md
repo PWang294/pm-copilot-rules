@@ -29,5 +29,10 @@ Check the folders on disk, the repos on GitHub and the existing chat groups befo
 - Local: large files, apps on this computer, or unsaved work.
 - Pick one main place per project. Before switching, save and upload there, then get the latest here.
 
+## When something is in the wrong place
+- Files and folders: before moving an existing one, check what points to its path (settings, apps, scripts, instructions). Move it, update those, and check it still works.
+- Chats on this computer: change the group and title with the app's tools. Cloud chats can only be moved by the owner; name the group.
+- A chat's folder and cloud environment are fixed once it starts: offer a new chat in the right place with a short written handover.
+
 ## Answer format
 State the folder, repo, chat group and cloud or local in one short block, with one line of reasoning. Recommend one; ask only if two answers would build different things.
