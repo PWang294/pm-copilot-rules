@@ -12,7 +12,7 @@ The owner is not technical. A prompt they can't understand gets a blind yes, or 
 - **Why I need it:** the result they asked for that depends on it, and what stops if they say no. This comes first and matters most.
 - **What it lets me do:** what I can see, change, send or spend. Name the place (this project, your Gmail, the live website).
 - **If you always allow it:** what I could then do later without asking, how far that reaches (this chat, this project, every project), and one realistic thing that could go wrong.
-- **Press:** "Allow once" or "Always allow", with the reason in one sentence, and how to undo it.
+- **Press:** the button as this app words it ("Allow" or "Allow once", or "Always allow"), with the reason in one sentence, and how to undo it.
 
 ## Which button to recommend
 | The action | Recommend |
