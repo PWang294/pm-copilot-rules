@@ -15,12 +15,16 @@
 - **Launch & legal readiness (public products):** plain-English release notes
   drafted (no ticket jargon); Privacy Policy, Terms (and Refunds if commerce)
   linked where needed; reminder that regulated wording needs lawyer review.
+- **First users (if anyone besides the owner will use it):** the first 10 to
+  20 people, where to reach them, and a short message drafted for the owner to
+  send. Use an installed marketing or outreach skill for the wording if there
+  is one. Never invent an audience, a waitlist or a sign-up number.
 - **Production:** everything in `references/security-production.md`.
 
 Go through the list above and `references/security-production.md`, and write
 everything missing into `PROJECT_STATE.md` under **Known issues and blockers**.
 
-Then ask, in one message of about 300 words with these parts, in this order:
+Then ask, in one message of about 350 words with these parts, in this order:
 
 1. **Result:** ready or not, and the main reason, in 2–3 sentences.
 2. **Not done or not checked:** the three gaps that could hurt people most,
@@ -29,8 +33,11 @@ Then ask, in one message of about 300 words with these parts, in this order:
    this part even when you recommend waiting, because a "go live now" option
    asks the owner to accept these risks. Nothing missing: say so.
 3. **The way back:** one sentence, with how long it takes.
-4. **Your call:** two options, 1–2 sentences each.
-5. **PM lesson:** one sentence.
+4. **First users** (if anyone besides the owner will use it): who hears about
+   it first, where, and the message to send them, in 2–4 sentences. Nobody
+   lined up yet: say so, and suggest where to start.
+5. **Your call:** two options, 1–2 sentences each.
+6. **PM lesson:** one sentence.
 
 If you changed something after the owner tried it, say what, and have them
 try that part again. Nothing goes live without a yes to this message: an
