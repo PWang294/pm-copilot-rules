@@ -1,6 +1,6 @@
 # pm-copilot-rules
 
-Release copy of PM Copilot v7.0. Contains instructions only: no keys, names or customer data.
+Release copy of PM Copilot v7.1. Contains instructions only: no keys, names or customer data.
 
 - `AGENTS.md` and `CLAUDE.md`: the always-on rules (identical).
 - `skills/`: `pm-copilot`, `web-design-copilot`, `explain-permissions`.

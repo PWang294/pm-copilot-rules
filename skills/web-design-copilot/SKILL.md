@@ -11,7 +11,7 @@ description: >-
   for backend-only APIs, CLI tools, databases, or auth logic (use pm-copilot).
 license: MIT
 metadata:
-  version: "7.0.0"
+  version: "7.1.0"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 

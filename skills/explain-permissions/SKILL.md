@@ -10,7 +10,7 @@ description: >-
   for general coding explanations or app-level end-user auth dialogs.
 license: MIT
 metadata:
-  version: "7.0.0"
+  version: "7.1.0"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
