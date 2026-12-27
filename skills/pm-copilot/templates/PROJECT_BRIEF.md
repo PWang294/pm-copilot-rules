@@ -4,6 +4,7 @@
 - **Tier:** Explore / Build / Production. **Upgrade triggers:** (e.g. real client data, payments, public launch)
 - **Problem and goal:** <Who has what problem, and why now?>
 - **Target users and success measures:** <Primary users; North Star metric + 1 counter-metric/guardrail>
+- **Demand check:** <What real people say, with link and date | Searched, nothing found | Could not open: source>
 - **Riskiest assumption & cheapest test:** <[Assumption] Value/Usability/Viability/Feasibility risk + smallest way to test before full build>
 - **Stack and why:** <Framework, DB, auth, host> **Alternative considered:** <Runner-up & why not> **Monthly running cost:** ~$<amount>
 - **v1 in scope (scope-hammered must-haves):**
