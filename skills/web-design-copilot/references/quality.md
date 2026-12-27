@@ -46,6 +46,11 @@ all viewports -> single batched fix -> confirm once -> stop).
   and Twitter Card (`summary_large_image`) tags.
 - `robots.txt` (verify no accidental staging `Disallow: /`!) and `sitemap.xml`.
 - Structured data (`application/ld+json` matching visible copy) where relevant.
+- **AI assistants can read it:** `robots.txt` and the host's bot settings let
+  AI *search* crawlers in (some hosts block bots by default; check current
+  docs). Letting AI companies *train* on the site is a separate choice: ask the
+  owner. Key facts (what, where, hours, prices, contact) are in the page's HTML
+  without scripts. Never promise that an assistant will recommend the site.
 - Favicon (`svg` + fallback), `apple-touch-icon`, web manifest, custom `404`.
 - Redesigns: **301 redirect map** verified so existing URLs/SEO do not break.
 
