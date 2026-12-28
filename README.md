@@ -1,9 +1,9 @@
 # pm-copilot-rules
 
-Release copy of PM Copilot v7.1. Contains instructions only: no keys, names or customer data.
+Release copy of PM Copilot v8.0 (draft). Contains instructions only: no keys, names or customer data.
 
 - `AGENTS.md` and `CLAUDE.md`: the always-on rules (identical).
-- `skills/`: `pm-copilot`, `web-design-copilot`, `explain-permissions`.
+- `skills/`: `pm-copilot` (applications), `web-design-copilot` (websites), `ui-ux-library` (shared design lookups), and skills you call by name: `demand-check`, `first-users`, `where-does-this-go`, `explain-permissions`.
 
 Cloud environments install one pinned, tested version with a short setup script (see `install.sh`).
 

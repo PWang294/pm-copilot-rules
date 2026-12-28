@@ -1,17 +1,15 @@
 ---
 name: web-design-copilot
 description: >-
-  Guides designing, building, restyling, reviewing, and launching anything
-  people look at in a browser or app: standalone websites, landing pages,
-  portfolios, docs sites, dashboards, app screens, and design systems
-  (DESIGN.md). Combines side-by-side visual directions, Surface Modes, 6 visual
-  schools, Google-format YAML tokens, anti-AI-slop craft, WCAG 2.2 AA QA, SEO,
-  and standalone web stack/header defaults. Works alone for static/marketing
-  sites and alongside pm-copilot via SPEC.md + DESIGN.md for apps. Do not use
-  for backend-only APIs, CLI tools, databases, or auth logic (use pm-copilot).
+  Guides designing, building, restyling, reviewing, and launching websites:
+  landing pages, marketing and business sites, portfolios, blogs, and docs
+  sites. Combines side-by-side visual directions, a saved DESIGN.md, WCAG 2.2
+  AA checks, SEO basics, and website stack and security defaults. Use for any
+  website whose job is to inform or persuade. Do not use for applications,
+  dashboards, logins, payments, or stored user data (use pm-copilot).
 license: MIT
 metadata:
-  version: "7.1.0"
+  version: "8.0.0"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
@@ -22,9 +20,9 @@ judges looks by seeing them, so show — don't just describe. Write decided
 values into `DESIGN.md` so future chats never drift.
 
 The always-on rules (`AGENTS.md` / `CLAUDE.md`) still apply. This skill owns
-how things look, read and ship on the front end. When an app needs logins,
-payments, databases or backend logic, `pm-copilot` owns that half and shares
-`SPEC.md` + `DESIGN.md` with you.
+websites from first look to launch. Applications belong to `pm-copilot`. The
+styles, design rules, quality checks and `DESIGN.md` template live in the
+shared `ui-ux-library` skill: look things up there.
 
 **The brief wins:** honor explicitly pinned aesthetics, palettes, fonts, logos
 and copy even when they conflict with a default anti-pattern warning.
@@ -41,8 +39,7 @@ and copy even when they conflict with a default anti-pattern warning.
 | `DESIGN.md` exists and request fits it | Follow it. No new directions, no taste quiz. Build, then Step 5. |
 | Existing product, no `DESIGN.md` | Document `DESIGN.md` from what ships today, then make the change. |
 | New page, website, product, or full restyle | Run Steps 1–6 below. |
-| Needs logins, payments, or stored user data | Design screens here via `DESIGN.md`; hand backend/data/auth to `pm-copilot`. |
-| Standalone marketing / portfolio / docs site (no backend) | Run Steps 1–6 and load [references/standalone-web.md](./references/standalone-web.md). |
+| Needs logins, payments, or stored user data | That part is an application: hand it to `pm-copilot`, sharing `DESIGN.md`. |
 
 ## Runtime tool adaptation
 
@@ -68,15 +65,15 @@ Ask **at most 3 questions** and state the rest out loud as assumptions:
 Assign the **Surface Mode** per page (`Persuade`, `Operate`, `Read`, or
 `Experience`) and calibrate the **4 Dials** (`visual-variance`,
 `motion-intensity`, `information-density`, `brand-fidelity`, 1–10) per
-[references/design-system.md](./references/design-system.md).
+`references/design-system.md` in `ui-ux-library`.
 
 ## 2. Directions They Can See
 
 Render the **same first screen** two or three ways side by side with real
 words. Only the first screen — the rest waits for their choice.
 
-- Pull directions from **different visual schools** in
-  `references/design-system.md` (never color swaps of one layout).
+- Look up directions in `ui-ux-library`, each from a **different visual
+  school** (never color swaps of one layout).
 - Vary color, lettering, layout **and** imagery, rooted in the actual subject.
 - Give each direction a plain name, one line on who it fits, and what it
   gives up. Recommend one.
@@ -88,20 +85,16 @@ words. Only the first screen — the rest waits for their choice.
 ## 3. Write Dual-Layer `DESIGN.md`
 
 As soon as a direction is chosen — before building further — fill in
-[templates/DESIGN.md](./templates/DESIGN.md) and save it in the project. It
+`templates/DESIGN.md` from `ui-ux-library` and save it in the project. It
 combines a **plain-English owner summary** with **Google's open-standard YAML
 tokens** (so agents and `@google/design.md` stay locked to one source of
 truth).
 
 ## 4. Build It
 
-- **Standalone website:** read [references/standalone-web.md](./references/standalone-web.md)
-  to pick the right stack (Vanilla / Astro + Tailwind v4 / Next.js / Vite+React),
-  wire `DESIGN.md` tokens into CSS, and build the full site top to bottom.
-- **Screens for an app:** build a clickable prototype of the main journey with
-  clearly marked sample data, including `empty`, `loading`, `error` and
-  `no permission` states. Record feedback in `SPEC.md`, then hand back to
-  `pm-copilot`.
+Read [references/standalone-web.md](./references/standalone-web.md)
+to pick the right stack, wire `DESIGN.md` tokens into CSS, and build the full
+site top to bottom.
 
 Use only values from `DESIGN.md`. Missing facts stay visible as honest gaps
 (e.g. `[Needed: real pricing]`), never believable fakes. Keep UI copy
@@ -111,7 +104,7 @@ domain-focused (no tech-stack bragging in headings or footers).
 
 Inspect at phone (`360–375px`), tablet (`768px`) and desktop (`1280–1440px`)
 together, plus keyboard nav and `200%` zoom, then run
-[references/quality.md](./references/quality.md) (WCAG 2.2 AA, CWV, SEO,
+`references/quality.md` in `ui-ux-library` (WCAG 2.2 AA, CWV, SEO,
 truthfulness, 5-dimension critique rubric):
 
 - **Pass 1:** find all issues across viewports and batch every fix together.

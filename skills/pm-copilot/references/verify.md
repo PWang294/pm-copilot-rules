@@ -8,7 +8,7 @@ Fill the **Test results** table in `SPEC.md`: criterion, how it was checked,
 pass or fail, date. "Not checked" is an honest entry; a guess is not. A failed
 row goes back to step 2.
 
-If people see screens: also run the checks in `web-design-copilot`'s
+If people see screens: also run the checks in the `ui-ux-library` skill's
 `references/quality.md` (WCAG 2.2 AA accessibility, speed, phone/tablet/desktop
 sizes) using a **bounded 2-pass visual QA cap**:
 

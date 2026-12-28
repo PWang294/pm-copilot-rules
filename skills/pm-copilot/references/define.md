@@ -16,16 +16,9 @@ Find out, by asking or assuming: the problem and who has it; who will use it
 happens if it breaks; when it's needed; what it must work with; the monthly
 budget.
 
-**Stress-test the idea** in the same message (4–5 short lines):
+**Stress-test the idea** in the same message (3–4 short lines):
 
 - Does something ready-made already solve this cheaply?
-- **Do people complain about this problem today?** If anyone besides the
-  owner will use it, run two or three searches for posts from the last year
-  or so where people describe the problem in their own words (forums, reviews
-  of rival apps). Report what they say, what they use instead, links, and what
-  you could not open. Nothing found is a finding too: say it. Posts show the
-  problem is real, not that people will use our answer. Never invent a post,
-  quote or number.
 - What is the **riskiest assumption** (Value, Usability, Viability or Feasibility)
   — and what is the cheapest test before we build the full thing?
 - What is an **anti-goal** (something that would make launch feel like a

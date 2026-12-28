@@ -1,3 +1,16 @@
+---
+name: where-does-this-go
+description: >-
+  Decides which folder, repository, chat or group something belongs in, and
+  whether to work in the cloud or on the computer. Use when the owner asks
+  "where should this live", "is this the right chat", or before creating a new
+  project folder or repository.
+license: MIT
+metadata:
+  version: "8.0.0"
+  compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
+---
+
 # Where does this go?
 
 Use for any "where should this live?" question, and before creating a project

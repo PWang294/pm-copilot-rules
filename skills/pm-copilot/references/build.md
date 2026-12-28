@@ -2,12 +2,9 @@
 
 Match the build order to whether people see screens:
 
-- **UI-facing apps (screens exist):** Open `web-design-copilot` first so it
-  shows 2–3 rendered directions of the first screen, saves the choice in
-  `DESIGN.md` and builds a clickable prototype. Record owner feedback in
-  `SPEC.md` before wiring backends or payments. Moving a button in a drawing
-  takes minutes; moving it after payments are wired means testing payments
-  again.
+- **UI-facing apps (screens exist):** Follow
+  [screens.md](./screens.md) first. Moving a button in a drawing takes
+  minutes; moving it after payments are wired means testing payments again.
 - **Headless APIs, scripts, automations & backend-only tools:** Settle the
   data model, input/output contracts and core logic first, backed by passing
   unit and integration tests, before connecting external triggers or schedules.
@@ -25,8 +22,6 @@ Then build the slice:
 
 Edit what exists; do not regenerate whole files unnecessarily. Change only
 what the task needs. Before a big rework, make a recovery branch and say so.
-Build every screen strictly from `DESIGN.md`; if it does not cover something,
-add the new rule there first — do not improvise on one screen.
 
 By tier:
 
