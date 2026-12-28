@@ -14,7 +14,8 @@ all viewports -> single batched fix -> confirm once -> stop).
   `alt` text; decorative images use `alt=""`.
 - Exactly **one `<h1>` per page**, then headings in order (`h1 -> h2 -> h3`).
   Real `<button>` and `<a>` elements, not clickable `<div>`s.
-- Touch targets >= 24px minimum, **44x44px** for mobile primary actions.
+- Touch targets on the web >= 24px minimum, **44x44px** for mobile primary
+  actions (installed phone apps: see `interface-rules.md`).
 - At **200% zoom** nothing is clipped or overlapping. Animations stop or soften
   under `@media (prefers-reduced-motion: reduce)`.
 - Run an automated scan (e.g. `axe`) when available, plus hands-on checks.

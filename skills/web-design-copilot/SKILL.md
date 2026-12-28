@@ -11,7 +11,7 @@ description: >-
   for backend-only APIs, CLI tools, databases, or auth logic (use pm-copilot).
 license: MIT
 metadata:
-  version: "7.2.0"
+  version: "7.2.1"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
@@ -38,11 +38,11 @@ and copy even when they conflict with a default anti-pattern warning.
 
 | Situation | Route |
 | --- | --- |
-| `DESIGN.md` exists and request fits it | Follow it. No new directions, no taste quiz. Build, then Step 5. |
-| Existing product, no `DESIGN.md` | Document `DESIGN.md` from what ships today, then make the change. |
+| `DESIGN.md` exists and request fits it (a forms/logins row below wins) | Follow it. No new directions, no taste quiz. Build, then Step 5. |
+| Existing product, no `DESIGN.md` (skip for quick fixes) | Document `DESIGN.md` from what ships today, then make the change. |
 | New page, website, product, or full restyle | Run Steps 1–6 below. |
-| Needs logins, payments, or stored user data | Design screens here via `DESIGN.md`; hand backend/data/auth to `pm-copilot`. |
-| Standalone marketing / portfolio / docs site (no backend) | Run Steps 1–6 and load [references/standalone-web.md](./references/standalone-web.md). |
+| Needs logins, payments, stored user data, or a form that keeps or emails people's details (contact, newsletter, waitlist) | Design screens here via `DESIGN.md`; hand backend/data/auth/forms to `pm-copilot`, which applies its tier, testing and independent review. |
+| Standalone marketing / portfolio / docs site (no backend, no such form) | Run Steps 1–6 and load [references/standalone-web.md](./references/standalone-web.md). |
 
 ## Runtime tool adaptation
 
@@ -85,8 +85,9 @@ python3 ui-library/scripts/search.py "fintech dashboard" --design-system
 python3 ui-library/scripts/search.py "error summary" --domain ux
 ```
 
-Results are suggestions. The owner's brief, `DESIGN.md` and the default tells
-in `references/design-system.md` override them, and `DESIGN.md` stays the only
+Results are suggestions. The owner's brief, `DESIGN.md` and every file in
+`references/` override them (ignore the library's printed checklist, timings
+and screen sizes), and `DESIGN.md` stays the only
 design record, so do not use `--persist`. If Python is unavailable or nothing
 matches, carry on without it and never present a guess as a library result.
 
@@ -115,6 +116,11 @@ truth).
 
 ## 4. Build It
 
+For a new site or full restyle, first get one OK on the plan: pages, what it is
+built with, monthly cost and what you need from them. It can share a message
+with the direction choice. In a `pm-copilot`
+project, its Approval 1 covers this; do not ask twice.
+
 - **Standalone website:** read [references/standalone-web.md](./references/standalone-web.md)
   to pick the right stack (Vanilla / Astro + Tailwind v4 / Next.js / Vite+React),
   wire `DESIGN.md` tokens into CSS, and build the full site top to bottom.
@@ -132,7 +138,8 @@ domain-focused (no tech-stack bragging in headings or footers).
 Inspect at phone (`360–375px`), tablet (`768px`) and desktop (`1280–1440px`)
 together, plus keyboard nav and `200%` zoom, then run
 [references/quality.md](./references/quality.md) (WCAG 2.2 AA, CWV, SEO,
-truthfulness, 5-dimension critique rubric):
+truthfulness) and the 5-dimension critique rubric in
+`references/design-system.md`:
 
 - **Pass 1:** find all issues across viewports and batch every fix together.
 - **Pass 2:** confirm fixes once and stop. Never enter endless polish loops.

@@ -25,7 +25,7 @@ keyboard rules live in `quality.md` and `design-system.md`.
 - Design the loading, no-data and failed states. Never draw invented data.
 - On phones, simplify (fewer ticks, horizontal bars) instead of shrinking.
 
-## Phone apps
+## Phone apps (installed, not web pages)
 
 - Respect safe areas: nothing under the notch, status bar or home indicator,
   and no content hidden behind fixed bars.

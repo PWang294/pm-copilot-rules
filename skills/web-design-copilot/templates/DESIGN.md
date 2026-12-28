@@ -3,39 +3,38 @@ version: "alpha"
 name: "<Brand / Design System Name>"
 description: "<One-line visual identity summary>"
 colors:
-  background: "#FAF9F6"
-  surface: "#FFFFFF"
-  text: "#18181B"
-  text-muted: "#52525B"
-  action: "#B8422E"
-  on-action: "#FFFFFF"
-  border: "#E4E4E7"
-  success: "#15803D"
-  warning: "#A16207"
-  danger: "#B91C1C"
+  background: "<background hex>"
+  surface: "<surface hex>"
+  text: "<text hex>"
+  text-muted: "<text-muted hex>"
+  action: "<action hex>"
+  on-action: "<on-action hex>"
+  border: "<border hex>"
+  success: "<success hex>"
+  warning: "<warning hex>"
+  danger: "<danger hex>"
 typography:
   display:
-    fontFamily: "Plus Jakarta Sans"
+    fontFamily: "<display font>"
     fontSize: "clamp(2.5rem, 5vw, 4.25rem)"
     fontWeight: "700"
     lineHeight: "1.06"
     letterSpacing: "-0.03em"
   h2:
-    fontFamily: "Plus Jakarta Sans"
+    fontFamily: "<display font>"
     fontSize: "clamp(1.75rem, 3vw, 2.5rem)"
     fontWeight: "600"
     lineHeight: "1.15"
     letterSpacing: "-0.02em"
   body-md:
-    fontFamily: "Instrument Sans"
+    fontFamily: "<body font>"
     fontSize: "1rem"
     fontWeight: "400"
     lineHeight: "1.6"
-  label-mono:
-    fontFamily: "JetBrains Mono"
-    fontSize: "0.75rem"
+  label:
+    fontFamily: "<body font>"
+    fontSize: "0.875rem"
     fontWeight: "500"
-    letterSpacing: "0.06em"
 rounded:
   sm: "6px"
   md: "10px"
@@ -79,16 +78,16 @@ components:
 
 | Job | Value | Used for | Contrast checked on |
 | --- | --- | --- | --- |
-| background | `#FAF9F6` | Page ground (60%) | `#18181B` (>= 4.5:1) |
-| text | `#18181B` | Primary copy & headings (30%) | `#FAF9F6` (>= 4.5:1) |
-| action | `#B8422E` | Main button only (10%) | `#FFFFFF` (>= 4.5:1) |
-| danger | `#B91C1C` | Errors & destructive actions | `#FFFFFF` (>= 4.5:1) |
+| background | `<hex>` | Page ground (60%) | `<hex>` (>= 4.5:1) |
+| text | `<hex>` | Primary copy & headings (30%) | `<hex>` (>= 4.5:1) |
+| action | `<hex>` | Main button only (10%) | `<hex>` (>= 4.5:1) |
+| danger | `<hex>` | Errors & destructive actions | `<hex>` (>= 4.5:1) |
 
 Dark mode: <Yes / No — rationale>.
 
 ## Typography
 
-<Display / reading pairing, fluid clamp() scale, 60–70ch measure, text-wrap: pretty, tabular-nums for figures.>
+<Display / reading pairing, fluid clamp() scale, up to 70ch measure, text-wrap: pretty, tabular-nums for figures.>
 
 ## Layout
 

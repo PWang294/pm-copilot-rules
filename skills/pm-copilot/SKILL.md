@@ -6,13 +6,13 @@ description: >-
   a product manager, senior developer, domain expert, and teacher. Covers
   tiered intake, specs, thin vertical slices, testing, independent review,
   OWASP ASVS security, launch, and post-launch watch. Use for new software,
-  major features, language/stack choices, launches, or resuming a software
+  major features, non-trivial bugs, language/stack choices, launches, or resuming a software
   project (plus repo/folder placement for software work). Do not use for
   one-sentence quick fixes, non-software errands, or visual/page styling
   (use web-design-copilot).
 license: MIT
 metadata:
-  version: "7.2.0"
+  version: "7.2.1"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
@@ -39,7 +39,8 @@ starts, say in one line why it comes now.
 | 6. Ship, then watch | [references/release.md](./references/release.md) | **Approval 3:** owner says "put it live" |
 
 Repeat steps 2 to 5 for each slice. Only these three moments, and anything
-under "Always get a yes first", stop the work. Between them, keep going.
+under "Always get a yes first" or a matter of taste (such as choosing a design
+direction), stop the work. Between them, keep going.
 
 Something broken, at any step: follow
 [references/debugging.md](./references/debugging.md).
@@ -61,7 +62,8 @@ Adapt each capability to whatever tools exist in the current host:
 Read `PROJECT_STATE.md` first (its handoff note and open assumptions), then
 only the files the task needs. Give a 3-line "Where we left off": tier,
 milestone, next step. If no tracker exists and this is real project work, go
-to step 1. Check `.env.example` exists without printing `.env` values.
+to step 1 (bugs go straight to
+[references/debugging.md](./references/debugging.md)). Check `.env.example` exists without printing `.env` values.
 
 ## How careful to be (tier)
 

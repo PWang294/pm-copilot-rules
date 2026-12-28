@@ -3,7 +3,7 @@
 Match the build order to whether people see screens:
 
 - **UI-facing apps (screens exist):** Open `web-design-copilot` first so it
-  shows 2–3 rendered directions of the first screen, saves the choice in
+  shows 2–3 rendered directions (new product with no `DESIGN.md` only) of the first screen, saves the choice in
   `DESIGN.md` and builds a clickable prototype. Record owner feedback in
   `SPEC.md` before wiring backends or payments. Moving a button in a drawing
   takes minutes; moving it after payments are wired means testing payments

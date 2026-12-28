@@ -1,6 +1,6 @@
 # pm-copilot-rules
 
-Release copy of PM Copilot v7.2. Contains instructions and one offline design search tool (Python). No keys, names or customer data.
+Release copy of PM Copilot v7.2.1. Contains instructions and one offline design search tool (Python). No keys, names or customer data.
 
 - `AGENTS.md` and `CLAUDE.md`: the always-on rules (identical).
 - `skills/`: `pm-copilot`, `web-design-copilot`, `explain-permissions`.

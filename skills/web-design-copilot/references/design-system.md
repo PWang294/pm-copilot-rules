@@ -9,7 +9,7 @@ how products start to look messy.
 | --- | --- | --- | --- |
 | **Persuade** | Decide and act | Landing pages, marketing, pricing, launches | High conviction, distinct POV, clear rhythm, real imagery, focused CTAs |
 | **Operate** | Complete a task accurately | Dashboards, apps, editors, checkout, admin | Precision, restraint, scannability, predictable controls |
-| **Read** | Understand deeply | Docs, blogs, essays, help centers | Calm typography, 60–72ch measure, crisp headings, effortless nav |
+| **Read** | Understand deeply | Docs, blogs, essays, help centers | Calm typography, 60–70ch measure, crisp headings, effortless nav |
 | **Experience** | Immerse inside the work | Portfolios, galleries, showcases, campaigns | Artifact leads and UI chrome recedes; bold pacing, curated media |
 
 ## Plan, then check the plan

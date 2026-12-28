@@ -30,12 +30,12 @@ Wire tokens once — never scatter raw hex codes across components:
   plus `[data-theme="dark"]` if dark mode is enabled.
 - Load fonts explicitly (`font-display: swap`) with matched fallback metrics.
 
-## 3. Standalone Website Security Baseline (Tier 1 & Tier 2)
+## 3. Standalone Website Security Baseline (Level 1 & Level 2)
 
-- **Tier 1 (Static):** HTTPS/HSTS, `rel="noopener noreferrer"` on external
+- **Level 1 (Static):** HTTPS/HSTS, `rel="noopener noreferrer"` on external
   `_blank` links, `npm audit --omit=dev` (when using Node), zero secrets in
   repo, no unreviewed third-party scripts, SRI hashes on CDN scripts.
-- **Tier 2 (Contact / newsletter / waitlist forms):** server-side validation
+- **Level 2 (Contact / newsletter / waitlist forms; run with `pm-copilot`):** server-side validation
   (e.g. Zod or managed form endpoint like Formspree/Resend), body-size limit,
   honeypot field + Turnstile or rate limit, generic error messages, zero PII
   logged to browser console.
