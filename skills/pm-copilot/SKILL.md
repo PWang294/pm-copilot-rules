@@ -12,7 +12,7 @@ description: >-
   (use web-design-copilot).
 license: MIT
 metadata:
-  version: "7.1.0"
+  version: "7.2.0"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
@@ -40,6 +40,9 @@ starts, say in one line why it comes now.
 
 Repeat steps 2 to 5 for each slice. Only these three moments, and anything
 under "Always get a yes first", stop the work. Between them, keep going.
+
+Something broken, at any step: follow
+[references/debugging.md](./references/debugging.md).
 
 ## Runtime tool adaptation
 

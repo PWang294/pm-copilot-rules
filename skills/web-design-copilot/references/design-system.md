@@ -12,6 +12,15 @@ how products start to look messy.
 | **Read** | Understand deeply | Docs, blogs, essays, help centers | Calm typography, 60–72ch measure, crisp headings, effortless nav |
 | **Experience** | Immerse inside the work | Portfolios, galleries, showcases, campaigns | Artifact leads and UI chrome recedes; bold pacing, curated media |
 
+## Plan, then check the plan
+
+Before building, write a short plan: 4 to 6 named colors, the typefaces and
+their jobs, a one-line layout idea (a rough text sketch helps compare), and
+what makes this page unlike others. Then ask: *would I produce this for any
+similar brief?* Where the answer is yes, change it and say what changed.
+**Spend boldness in one place:** one memorable element, quiet everything else.
+Open the page with the most characteristic thing in the subject's world.
+
 ## Four Calibration Dials (1–10)
 
 Set these in `DESIGN.md` as real decision variables (resolve conflicts
@@ -86,7 +95,7 @@ Reject these defaults **unless explicitly pinned by the brand/brief**:
 | Pattern | Why it fails | Repair |
 | --- | --- | --- |
 | Purple/indigo/pink gradients on `#0D1117` dark | Overused template cliché | Brand-native neutral + one purposeful accent |
-| Pulsing pill/biscuit badge above `<h1>` | Signals generated hero immediately | Clean headline or quiet plain eyebrow |
+| Pulsing pill/biscuit badge above `<h1>` | Signals generated hero immediately | Clean headline, no label above it |
 | Gradient-filled keywords inside headlines | Low contrast, noisy | Weight, size, italics, or color restraint |
 | Colored left-border accent cards / glowing borders | Visual crutch / dashboard noise | Whitespace, tonal shift, or hairline border |
 | Emoji as UI icons | Inconsistent across OSes | Single crisp SVG icon set (Lucide/Heroicons) |
@@ -96,8 +105,25 @@ Reject these defaults **unless explicitly pinned by the brand/brief**:
 | Grid-line / particle-mesh wallpaper backgrounds | Competes with copy | Calm tone, subtle texture, or real photo |
 | Fabricated stats, fake logos, dummy quotes | Destroys credibility instantly | Mark `[Needed: real metric/logo]` clearly |
 
+Also default tells, to avoid unless the brief asks:
+
+- Cream background, high-contrast serif and terracotta accent; near-black with
+  one acid accent; newspaper columns with hairlines and square corners. The
+  visual schools above are starting points: do not ship one unchanged.
+- One word of a headline accented; all-caps or tracked labels above headings.
+- Identical rounded cards with the same soft shadow everywhere.
+- Meta text joined by middle dots; arrows added to buttons and links; small
+  data labels in a monospace font for decoration.
+- Numbered 01 / 02 / 03 markers on content that is not a sequence.
+- Fade-up on every section and hover effects on every card. Prefer one
+  orchestrated moment; motion that answers a tap or click is welcome.
+
 *(Quick gut-check: if the page would still make sense with another company's
 name swapped in, go back to the subject.)*
+
+Parts of this file are adapted from Anthropic's "frontend-design" skill
+(Apache 2.0, see `../LICENSES/frontend-design-Apache-2.0.txt`), rewritten and
+shortened.
 
 ## Five-Dimension Critique Rubric (0–10 each)
 

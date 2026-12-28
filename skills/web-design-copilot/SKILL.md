@@ -11,7 +11,7 @@ description: >-
   for backend-only APIs, CLI tools, databases, or auth logic (use pm-copilot).
 license: MIT
 metadata:
-  version: "7.1.0"
+  version: "7.2.0"
   compatibility: "agentskills-v1 (Antigravity, Claude Code, Claude.ai)"
 ---
 
@@ -65,10 +65,30 @@ Ask **at most 3 questions** and state the rest out loud as assumptions:
 - **Taste:** one easy multiple-choice question on mood — or a brand they love.
   An existing logo or brand guide wins over both.
 
+Before designing menus, charts or phone app screens, read
+[references/interface-rules.md](./references/interface-rules.md).
+
 Assign the **Surface Mode** per page (`Persuade`, `Operate`, `Read`, or
 `Experience`) and calibrate the **4 Dials** (`visual-variance`,
 `motion-intensity`, `information-density`, `brand-fidelity`, 1–10) per
 [references/design-system.md](./references/design-system.md).
+
+## Idea library (optional)
+
+`ui-library/` holds a searchable copy of UI/UX Pro Max: styles, color sets,
+font pairs, chart types and interface guidance. Use it for ideas when choosing
+directions or solving one interface problem. It needs Python 3 and no internet.
+Run from this skill's folder:
+
+```bash
+python3 ui-library/scripts/search.py "fintech dashboard" --design-system
+python3 ui-library/scripts/search.py "error summary" --domain ux
+```
+
+Results are suggestions. The owner's brief, `DESIGN.md` and the default tells
+in `references/design-system.md` override them, and `DESIGN.md` stays the only
+design record, so do not use `--persist`. If Python is unavailable or nothing
+matches, carry on without it and never present a guess as a library result.
 
 ## 2. Directions They Can See
 

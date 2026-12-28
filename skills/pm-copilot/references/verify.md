@@ -16,6 +16,24 @@ sizes) using a **bounded 2-pass visual QA cap**:
   `200%` zoom, console errors and primary flows; fix everything in one batch.
 - *Pass 2:* confirm fixes once and stop. No open-ended polish loops.
 
+## The bar for done (every change)
+
+"Done" means this slice's acceptance criteria **and** this standing bar. Do not
+lower it to meet a date. If an item does not apply, say which and why.
+
+- It was run and behaves as intended, not only compiled.
+- New behavior has a test that fails without the change; older tests still pass.
+- Error and edge cases are handled, not only the happy path.
+- No leftover debug output, dead code, unrelated edits or skipped tests.
+- Data, settings and older app versions that depend on it still work.
+- Untrusted input, logins and stored data were checked for security.
+- Failures on new critical paths leave a log someone can find.
+- There is a way to undo it, and notes describe how it works now.
+
+If the project has its own checks or written bar, that applies too. Adapted
+from the Definition of Done in Agent Skills by Addy Osmani (MIT, see
+`../LICENSES/agent-skills-MIT.txt`).
+
 ## 4. Review it
 
 The person who built something reads what they meant, not what is there. So
